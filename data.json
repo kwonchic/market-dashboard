@@ -38,8 +38,8 @@
       "auto": true
     },
     "vix": {
-      "num": 19.7,
-      "val": "20 · 잠잠",
+      "num": 19.3,
+      "val": "19 · 잠잠",
       "src_date": "12-02",
       "auto": true,
       "vix_falling": true
@@ -121,12 +121,11 @@
       "last_attempt_at": "2026-12-02T21:35:02+09:00"
     },
     "fx": {
-      "num": 1331,
-      "val": "~1,331원 · 안정",
+      "num": 1327,
+      "val": "~1,327원 · 안정",
       "src_date": "12-02",
       "auto": true,
-      "tone": "green",
-      "note": "validFrom 2026-12-02T21:34:26.000+09:00"
+      "tone": "green"
     },
     "bok": {
       "num": 3.25,
@@ -225,7 +224,7 @@
         "sma50": 222304.0,
         "sma200": 242518.25,
         "rsi14": 47.76,
-        "volume_ratio": 0.93
+        "volume_ratio": 0.953
       },
       {
         "symbol": "000660.KS",
@@ -263,7 +262,7 @@
         "sma50": 1391360.0,
         "sma200": 1540665.0,
         "rsi14": 53.41,
-        "volume_ratio": 0.94
+        "volume_ratio": 0.946
       },
       {
         "symbol": "AAPL",
@@ -875,5 +874,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-02T21:35:04+09:00"
+  "generatedAt": "2026-12-02T21:42:32+09:00"
 }
