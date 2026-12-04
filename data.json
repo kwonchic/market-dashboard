@@ -38,9 +38,9 @@
       "auto": true
     },
     "vix": {
-      "num": 18.5,
-      "val": "18 · 잠잠",
-      "src_date": "12-03",
+      "num": 20.1,
+      "val": "20 · 경계",
+      "src_date": "12-04",
       "auto": true,
       "vix_falling": true
     },
@@ -121,12 +121,11 @@
       "last_attempt_at": "2026-12-04T16:05:01+09:00"
     },
     "fx": {
-      "num": 1324,
-      "val": "~1,324원 · 안정",
+      "num": 1320,
+      "val": "~1,320원 · 안정",
       "src_date": "12-04",
       "auto": true,
-      "tone": "green",
-      "note": "validFrom 2026-12-04T16:04:32.000+09:00"
+      "tone": "green"
     },
     "bok": {
       "num": 3.25,
@@ -194,61 +193,61 @@
         "name": "삼성전자",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-03",
+        "src_date": "2026-12-04",
         "currency": "KRW",
         "points": 245,
         "quality": "ok",
-        "score": 32,
+        "score": 16,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-17.2%)",
+            "text": "200일선 아래 (-22.3%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-9.1%)",
+            "text": "50일선 아래 (-13.9%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 위 (+5.0%)",
-            "tone": "pos"
+            "text": "20일선 아래 (-1.4%)",
+            "tone": "neg"
           },
           {
             "text": "20일선이 50일선 아래",
             "tone": "neg"
           }
         ],
-        "close": 201000.0,
-        "ret_1d": 0.028133,
-        "ret_20d": -0.002481,
-        "sma20": 191435.0,
-        "sma50": 221104.0,
-        "sma200": 242730.25,
-        "rsi14": 50.66,
-        "volume_ratio": 0.757
+        "close": 188800.0,
+        "ret_1d": -0.060697,
+        "ret_20d": 0.00053,
+        "sma20": 191440.0,
+        "sma50": 219400.0,
+        "sma200": 242842.25,
+        "rsi14": 44.73,
+        "volume_ratio": 1.542
       },
       {
         "symbol": "000660.KS",
         "name": "SK하이닉스",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-03",
+        "src_date": "2026-12-04",
         "currency": "KRW",
         "points": 245,
         "quality": "ok",
-        "score": 35,
+        "score": 37,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-13.4%)",
+            "text": "200일선 아래 (-18.9%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-3.2%)",
+            "text": "50일선 아래 (-8.5%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 위 (+14.0%)",
+            "text": "20일선 위 (+6.3%)",
             "tone": "pos"
           },
           {
@@ -256,14 +255,14 @@
             "tone": "neg"
           }
         ],
-        "close": 1337000.0,
-        "ret_1d": 0.035631,
-        "ret_20d": 0.057753,
-        "sma20": 1172300.0,
-        "sma50": 1380960.0,
-        "sma200": 1543155.0,
-        "rsi14": 56.04,
-        "volume_ratio": 0.861
+        "close": 1253000.0,
+        "ret_1d": -0.062827,
+        "ret_20d": 0.10689,
+        "sma20": 1178350.0,
+        "sma50": 1368660.0,
+        "sma200": 1544985.0,
+        "rsi14": 50.44,
+        "volume_ratio": 1.46
       },
       {
         "symbol": "AAPL",
@@ -301,7 +300,7 @@
         "sma50": 344.4982,
         "sma200": 306.6036,
         "rsi14": 47.84,
-        "volume_ratio": 0.698
+        "volume_ratio": 0.708
       },
       {
         "symbol": "FLNC",
@@ -339,7 +338,7 @@
         "sma50": 5.8914,
         "sma200": 13.2165,
         "rsi14": 53.98,
-        "volume_ratio": 0.747
+        "volume_ratio": 0.748
       },
       {
         "symbol": "CPER",
@@ -415,7 +414,7 @@
         "sma50": 71.908,
         "sma200": 85.3482,
         "rsi14": 28.34,
-        "volume_ratio": 2.328
+        "volume_ratio": 2.337
       },
       {
         "symbol": "SKHY",
@@ -453,7 +452,7 @@
         "sma50": 147.6296,
         "sma200": null,
         "rsi14": 54.12,
-        "volume_ratio": 0.724
+        "volume_ratio": 0.728
       },
       {
         "symbol": "NTRA",
@@ -491,7 +490,7 @@
         "sma50": 366.3167,
         "sma200": 276.9821,
         "rsi14": 41.41,
-        "volume_ratio": 0.85
+        "volume_ratio": 0.851
       },
       {
         "symbol": "BMNR",
@@ -529,7 +528,7 @@
         "sma50": 20.5114,
         "sma200": 20.0207,
         "rsi14": 32.96,
-        "volume_ratio": 1.739
+        "volume_ratio": 1.765
       },
       {
         "symbol": "NEE",
@@ -567,7 +566,7 @@
         "sma50": 81.8268,
         "sma200": 87.0358,
         "rsi14": 65.53,
-        "volume_ratio": 0.735
+        "volume_ratio": 0.744
       },
       {
         "symbol": "NU",
@@ -605,7 +604,7 @@
         "sma50": 13.2088,
         "sma200": 13.8444,
         "rsi14": 45.68,
-        "volume_ratio": 1.107
+        "volume_ratio": 1.109
       },
       {
         "symbol": "ALAB",
@@ -643,7 +642,7 @@
         "sma50": 270.0276,
         "sma200": 261.2715,
         "rsi14": 47.42,
-        "volume_ratio": 0.734
+        "volume_ratio": 0.737
       },
       {
         "symbol": "VRT",
@@ -681,7 +680,7 @@
         "sma50": 214.1308,
         "sma200": 270.1068,
         "rsi14": 52.77,
-        "volume_ratio": 0.565
+        "volume_ratio": 0.566
       },
       {
         "symbol": "NVTS",
@@ -719,7 +718,7 @@
         "sma50": 9.2611,
         "sma200": 13.1952,
         "rsi14": 53.26,
-        "volume_ratio": 0.668
+        "volume_ratio": 0.67
       },
       {
         "symbol": "QBTS",
@@ -757,7 +756,7 @@
         "sma50": 11.5925,
         "sma200": 17.7256,
         "rsi14": 56.76,
-        "volume_ratio": 3.081
+        "volume_ratio": 3.09
       },
       {
         "symbol": "SMR",
@@ -795,7 +794,7 @@
         "sma50": 5.5918,
         "sma200": 9.3311,
         "rsi14": 39.39,
-        "volume_ratio": 1.239
+        "volume_ratio": 1.241
       },
       {
         "symbol": "COHR",
@@ -833,7 +832,7 @@
         "sma50": 246.0912,
         "sma200": 296.8991,
         "rsi14": 60.48,
-        "volume_ratio": 0.536
+        "volume_ratio": 0.561
       },
       {
         "symbol": "CRDO",
@@ -871,9 +870,9 @@
         "sma50": 158.1058,
         "sma200": 180.6366,
         "rsi14": 41.9,
-        "volume_ratio": 1.211
+        "volume_ratio": 1.214
       }
     ]
   },
-  "generatedAt": "2026-12-04T16:05:03+09:00"
+  "generatedAt": "2026-12-04T20:37:40+09:00"
 }
