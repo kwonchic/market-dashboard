@@ -1,23 +1,23 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-08",
   "note_freshness": "페이지 생성 시각과 지표별 기준일은 다르다. 국내 수급은 '수급 기준일'(완료 거래일, 연도 포함)을 따로 표시하며, 수집 실패 시 이전 값을 지연/실패로 표시한다. 출처: 국내 가격·수급 토스증권 Open API, 삼성전자 PBR Valueline, 기준금리 한국은행.",
   "us": {
     "trend": {
       "num": 0,
       "val": "200일선 이탈",
-      "src_date": "12-04",
+      "src_date": "12-07",
       "auto": false,
       "tone": "red",
-      "note": "S&P 7,297 / 50일선 7,561 / 200일선 7,367 · 63일 고점대비 -6.7% · 20일 -0.8%",
+      "note": "S&P 7,209 / 50일선 7,559 / 200일선 7,367 · 63일 고점대비 -7.8% · 20일 -2.0%",
       "above20": false,
       "above50": false,
       "above200": false,
       "ma200_up": true,
       "golden": true,
-      "dd63": -0.0667,
-      "reb63": 0.056,
-      "dd252": -0.0667,
-      "r20": -0.0077
+      "dd63": -0.078,
+      "reb63": 0.0432,
+      "dd252": -0.078,
+      "r20": -0.0197
     },
     "cape": {
       "num": 38.21,
@@ -26,9 +26,9 @@
       "auto": true
     },
     "hy": {
-      "num": 348,
-      "val": "348bp · 주의 구간",
-      "src_date": "12-03",
+      "num": 355,
+      "val": "355bp · 주의 구간",
+      "src_date": "12-04",
       "auto": true
     },
     "breadth": {
@@ -38,11 +38,11 @@
       "auto": true
     },
     "vix": {
-      "num": 21.7,
-      "val": "22 · 경계",
-      "src_date": "12-04",
+      "num": 23.6,
+      "val": "24 · 경계",
+      "src_date": "12-07",
       "auto": true,
-      "vix_falling": true
+      "vix_falling": false
     },
     "real_yield": {
       "num": 2.95,
@@ -121,12 +121,11 @@
       "last_attempt_at": "2026-12-07T23:55:07+09:00"
     },
     "fx": {
-      "num": 1317,
-      "val": "~1,317원 · 안정",
-      "src_date": "12-07",
+      "num": 1318,
+      "val": "~1,318원 · 안정",
+      "src_date": "12-08",
       "auto": true,
-      "tone": "green",
-      "note": "validFrom 2026-12-07T23:54:33.000+09:00"
+      "tone": "green"
     },
     "bok": {
       "num": 3.25,
@@ -272,7 +271,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 68,
         "label": "우호",
@@ -310,7 +309,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 33,
         "label": "주의",
@@ -348,7 +347,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 15,
         "label": "주의",
@@ -386,7 +385,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 16,
         "label": "주의",
@@ -462,7 +461,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 44,
         "label": "관망",
@@ -500,7 +499,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 12,
         "label": "주의",
@@ -538,7 +537,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 80,
         "label": "우호",
@@ -576,7 +575,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 21,
         "label": "주의",
@@ -614,7 +613,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 26,
         "label": "주의",
@@ -652,7 +651,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 36,
         "label": "주의",
@@ -690,7 +689,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 33,
         "label": "주의",
@@ -728,7 +727,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 31,
         "label": "주의",
@@ -766,7 +765,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 12,
         "label": "주의",
@@ -804,7 +803,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 40,
         "label": "주의",
@@ -842,7 +841,7 @@
         "error": null,
         "src_date": "2026-12-04",
         "currency": "USD",
-        "points": 251,
+        "points": 250,
         "quality": "ok",
         "score": 16,
         "label": "주의",
@@ -875,5 +874,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T23:55:08+09:00"
+  "generatedAt": "2026-12-08T05:36:29+09:00"
 }
