@@ -121,8 +121,8 @@
       "last_attempt_at": "2026-12-09T08:35:02+09:00"
     },
     "fx": {
-      "num": 1313,
-      "val": "~1,313원 · 안정",
+      "num": 1319,
+      "val": "~1,319원 · 안정",
       "src_date": "12-09",
       "auto": true,
       "tone": "green"
@@ -195,7 +195,7 @@
         "error": null,
         "src_date": "2026-12-08",
         "currency": "KRW",
-        "points": 245,
+        "points": 244,
         "quality": "ok",
         "score": 17,
         "label": "주의",
@@ -233,7 +233,7 @@
         "error": null,
         "src_date": "2026-12-08",
         "currency": "KRW",
-        "points": 245,
+        "points": 244,
         "quality": "ok",
         "score": 34,
         "label": "주의",
@@ -874,5 +874,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T08:41:04+09:00"
+  "generatedAt": "2026-12-09T09:59:56+09:00"
 }
