@@ -38,9 +38,9 @@
       "auto": true
     },
     "vix": {
-      "num": 26.2,
-      "val": "26 · 경계",
-      "src_date": "12-10",
+      "num": 25.2,
+      "val": "25 · 경계",
+      "src_date": "12-11",
       "auto": true,
       "vix_falling": false
     },
@@ -224,7 +224,7 @@
         "sma50": 210294.0,
         "sma200": 243013.75,
         "rsi14": 39.64,
-        "volume_ratio": 0.954
+        "volume_ratio": 1.018
       },
       {
         "symbol": "000660.KS",
@@ -262,7 +262,7 @@
         "sma50": 1311760.0,
         "sma200": 1553825.0,
         "rsi14": 44.84,
-        "volume_ratio": 0.837
+        "volume_ratio": 0.886
       },
       {
         "symbol": "AAPL",
@@ -874,5 +874,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T16:20:31+09:00"
+  "generatedAt": "2026-12-11T21:13:28+09:00"
 }
