@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "note_freshness": "페이지 생성 시각과 지표별 기준일은 다르다. 국내 수급은 '수급 기준일'(완료 거래일, 연도 포함)을 따로 표시하며, 수집 실패 시 이전 값을 지연/실패로 표시한다. 출처: 국내 가격·수급 토스증권 Open API, 삼성전자 PBR Valueline, 기준금리 한국은행.",
   "us": {
     "trend": {
@@ -92,7 +92,7 @@
       "i5_jo": -0.9371,
       "unit": "KRW; 집계는 조원(1e12)",
       "source": "toss-openapi:/api/v1/market-indicators/KOSPI/investor-trading",
-      "observed_at": "2026-12-11T23:55:06+09:00",
+      "observed_at": "2026-12-12T08:35:06+09:00",
       "collect_status": "ok",
       "window_validation": "kospi_candles",
       "validated_trading_dates": [
@@ -117,27 +117,27 @@
         "2026-11-17",
         "2026-11-16"
       ],
-      "last_success_at": "2026-12-11T23:55:06+09:00",
-      "last_attempt_at": "2026-12-11T23:55:06+09:00"
+      "last_success_at": "2026-12-12T08:35:06+09:00",
+      "last_attempt_at": "2026-12-12T08:35:06+09:00"
     },
     "fx": {
-      "num": 1331,
-      "val": "~1,331원 · 안정",
-      "src_date": "12-11",
+      "num": 1329,
+      "val": "~1,329원 · 안정",
+      "src_date": "12-12",
       "auto": true,
       "tone": "green",
-      "note": "validFrom 2026-12-11T23:54:49.000+09:00"
+      "note": "validFrom 2026-12-12T08:34:49.000+09:00"
     },
     "bok": {
       "num": 3.25,
       "val": "3.25% (마지막 변경 2026-11-26)",
       "src_date": "11-26",
       "rate_change_date": "2026-11-26",
-      "observed_at": "2026-12-11T23:55:07+09:00",
+      "observed_at": "2026-12-12T08:35:07+09:00",
       "auto": true,
       "tone": "red",
       "tone_basis": "last_rate_change",
-      "note": "한국은행 기준금리 추이표: 마지막 변경 2026-11-26, 3.00% → 3.25% (0.25%p 인상). 최근 금통위 결정일·동결 여부를 뜻하지 않음. 조회 2026-12-11T23:55:07+09:00",
+      "note": "한국은행 기준금리 추이표: 마지막 변경 2026-11-26, 3.00% → 3.25% (0.25%p 인상). 최근 금통위 결정일·동결 여부를 뜻하지 않음. 조회 2026-12-12T08:35:07+09:00",
       "source": "BOK",
       "source_url": "https://www.bok.or.kr/portal/singl/baseRate/list.do?menuNo=200656"
     },
@@ -175,14 +175,14 @@
       ]
     },
     "samsung_pbr": {
-      "num": 1.8,
-      "val": "삼성전자 PBR 1.80배",
+      "num": 1.7,
+      "val": "삼성전자 PBR 1.70배",
       "src_date": "12-11",
       "auto": true,
       "tone": "red",
       "source": "Valueline",
       "threshold": 1.0,
-      "note": "사용자 기준: PBR 1.0 이하 강매수. 현재는 기준보다 80% 높음."
+      "note": "사용자 기준: PBR 1.0 이하 강매수. 현재는 기준보다 70% 높음."
     }
   },
   "watchlist": {
@@ -875,5 +875,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-11T23:55:07+09:00"
+  "generatedAt": "2026-12-12T08:35:08+09:00"
 }
