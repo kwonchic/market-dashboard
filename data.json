@@ -38,9 +38,9 @@
       "auto": true
     },
     "vix": {
-      "num": 23.2,
-      "val": "23 · 경계",
-      "src_date": "12-11",
+      "num": 23.8,
+      "val": "24 · 경계",
+      "src_date": "12-14",
       "auto": true,
       "vix_falling": false
     },
@@ -193,61 +193,23 @@
         "name": "삼성전자",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-11",
+        "src_date": "2026-12-14",
         "currency": "KRW",
-        "points": 243,
+        "points": 244,
         "quality": "ok",
-        "score": 13,
+        "score": 15,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-27.6%)",
+            "text": "200일선 아래 (-27.8%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-16.4%)",
+            "text": "50일선 아래 (-15.7%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -14.6%",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선 아래 (-5.9%)",
-            "tone": "neg"
-          }
-        ],
-        "close": 175900.0,
-        "ret_1d": -0.058855,
-        "ret_20d": -0.146117,
-        "sma20": 186885.0,
-        "sma50": 210294.0,
-        "sma200": 243013.75,
-        "rsi14": 39.64,
-        "volume_ratio": 0.916
-      },
-      {
-        "symbol": "000660.KS",
-        "name": "SK하이닉스",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-11",
-        "currency": "KRW",
-        "points": 243,
-        "quality": "ok",
-        "score": 18,
-        "label": "주의",
-        "reasons": [
-          {
-            "text": "200일선 아래 (-25.0%)",
-            "tone": "neg"
-          },
-          {
-            "text": "50일선 아래 (-11.2%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선 아래 (-1.4%)",
+            "text": "20일선 아래 (-5.6%)",
             "tone": "neg"
           },
           {
@@ -255,14 +217,52 @@
             "tone": "neg"
           }
         ],
-        "close": 1165000.0,
-        "ret_1d": -0.08123,
-        "ret_20d": -0.041941,
-        "sma20": 1181900.0,
-        "sma50": 1311760.0,
-        "sma200": 1553825.0,
-        "rsi14": 44.84,
-        "volume_ratio": 0.798
+        "close": 175500.0,
+        "ret_1d": -0.002274,
+        "ret_20d": -0.108232,
+        "sma20": 185820.0,
+        "sma50": 208284.0,
+        "sma200": 242940.75,
+        "rsi14": 39.47,
+        "volume_ratio": 0.969
+      },
+      {
+        "symbol": "000660.KS",
+        "name": "SK하이닉스",
+        "status": "ok",
+        "error": null,
+        "src_date": "2026-12-14",
+        "currency": "KRW",
+        "points": 244,
+        "quality": "ok",
+        "score": 35,
+        "label": "주의",
+        "reasons": [
+          {
+            "text": "200일선 아래 (-23.4%)",
+            "tone": "neg"
+          },
+          {
+            "text": "50일선 아래 (-8.3%)",
+            "tone": "neg"
+          },
+          {
+            "text": "20일선 위 (+0.5%)",
+            "tone": "pos"
+          },
+          {
+            "text": "20일선이 50일선 아래",
+            "tone": "neg"
+          }
+        ],
+        "close": 1191000.0,
+        "ret_1d": 0.022318,
+        "ret_20d": 0.063393,
+        "sma20": 1185450.0,
+        "sma50": 1298920.0,
+        "sma200": 1555035.0,
+        "rsi14": 46.71,
+        "volume_ratio": 0.73
       },
       {
         "symbol": "AAPL",
@@ -874,5 +874,5 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T14:20:27+09:00"
+  "generatedAt": "2026-12-14T19:56:25+09:00"
 }
