@@ -8,16 +8,16 @@
       "src_date": "12-16",
       "auto": false,
       "tone": "red",
-      "note": "S&P 6,948 / 50일선 7,460 / 200일선 7,375 · 63일 고점대비 -11.1% · 20일 -5.3%",
+      "note": "S&P 6,974 / 50일선 7,460 / 200일선 7,375 · 63일 고점대비 -10.8% · 20일 -5.0%",
       "above20": false,
       "above50": false,
       "above200": false,
       "ma200_up": true,
       "golden": true,
-      "dd63": -0.1114,
-      "reb63": 0.0079,
-      "dd252": -0.1114,
-      "r20": -0.0535
+      "dd63": -0.1081,
+      "reb63": 0.0117,
+      "dd252": -0.1081,
+      "r20": -0.0499
     },
     "cape": {
       "num": 38.21,
@@ -38,16 +38,16 @@
       "auto": true
     },
     "vix": {
-      "num": 23.9,
+      "num": 23.8,
       "val": "24 · 경계",
       "src_date": "12-16",
       "auto": true,
       "vix_falling": true
     },
     "real_yield": {
-      "num": 2.78,
-      "val": "2.78% · 강한 부담",
-      "src_date": "12-14",
+      "num": 2.77,
+      "val": "2.77% · 강한 부담",
+      "src_date": "12-15",
       "auto": true
     }
   },
@@ -269,7 +269,7 @@
         "name": "Apple",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -277,11 +277,11 @@
         "label": "관망",
         "reasons": [
           {
-            "text": "200일선 위 (+5.8%)",
+            "text": "200일선 위 (+5.4%)",
             "tone": "pos"
           },
           {
-            "text": "50일선 아래 (-5.3%)",
+            "text": "50일선 아래 (-5.5%)",
             "tone": "neg"
           },
           {
@@ -293,97 +293,97 @@
             "tone": "pos"
           }
         ],
-        "close": 327.68,
-        "ret_1d": -0.015,
-        "ret_20d": -0.071149,
-        "sma20": 347.9235,
-        "sma50": 345.8456,
-        "sma200": 309.6162,
-        "rsi14": 33.09,
-        "volume_ratio": 0.941
+        "close": 326.57,
+        "ret_1d": -0.003387,
+        "ret_20d": -0.072007,
+        "sma20": 346.6565,
+        "sma50": 345.7044,
+        "sma200": 309.9303,
+        "rsi14": 32.41,
+        "volume_ratio": 1.288
       },
       {
         "symbol": "FLNC",
         "name": "플루언스 에너지",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 40,
-        "label": "주의",
+        "score": 60,
+        "label": "관망",
         "reasons": [
           {
-            "text": "200일선 아래 (-57.8%)",
+            "text": "200일선 아래 (-50.8%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-1.9%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일 수익률 +25.6%",
+            "text": "50일선 위 (+14.6%)",
             "tone": "pos"
           },
           {
-            "text": "20일선 위 (+11.0%)",
+            "text": "20일 수익률 +53.4%",
+            "tone": "pos"
+          },
+          {
+            "text": "20일선 위 (+26.1%)",
             "tone": "pos"
           }
         ],
-        "close": 5.39,
-        "ret_1d": 0.069444,
-        "ret_20d": 0.25641,
-        "sma20": 4.8547,
-        "sma50": 5.4957,
-        "sma200": 12.779,
-        "rsi14": 52.59,
-        "volume_ratio": 0.771
+        "close": 6.26,
+        "ret_1d": 0.16141,
+        "ret_20d": 0.534314,
+        "sma20": 4.9637,
+        "sma50": 5.4603,
+        "sma200": 12.7357,
+        "rsi14": 62.16,
+        "volume_ratio": 1.537
       },
       {
         "symbol": "CPER",
         "name": "CPER",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 18,
+        "score": 14,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-16.3%)",
+            "text": "200일선 아래 (-15.9%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-14.0%)",
+            "text": "50일선 아래 (-13.3%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -12.5%",
+            "text": "20일 수익률 -12.1%",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-5.1%)",
+            "text": "20일선 아래 (-4.1%)",
             "tone": "neg"
           }
         ],
-        "close": 31.52,
-        "ret_1d": 0.001589,
-        "ret_20d": -0.125173,
-        "sma20": 33.208,
-        "sma50": 36.6708,
-        "sma200": 37.6756,
-        "rsi14": 29.26,
-        "volume_ratio": 0.781
+        "close": 31.65,
+        "ret_1d": 0.004124,
+        "ret_20d": -0.120589,
+        "sma20": 32.991,
+        "sma50": 36.5032,
+        "sma200": 37.6559,
+        "rsi14": 30.65,
+        "volume_ratio": 0.619
       },
       {
         "symbol": "CRCL",
         "name": "써클 인터넷 그룹",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -391,113 +391,113 @@
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-51.6%)",
+            "text": "200일선 아래 (-51.5%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-37.7%)",
+            "text": "50일선 아래 (-37.0%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -29.3%",
+            "text": "20일 수익률 -25.5%",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-14.8%)",
+            "text": "20일선 아래 (-13.7%)",
             "tone": "neg"
           }
         ],
-        "close": 40.77,
-        "ret_1d": -0.059516,
-        "ret_20d": -0.292801,
-        "sma20": 47.8685,
-        "sma50": 65.4764,
-        "sma200": 84.1589,
-        "rsi14": 28.01,
-        "volume_ratio": 1.254
+        "close": 40.71,
+        "ret_1d": -0.001472,
+        "ret_20d": -0.254805,
+        "sma20": 47.1725,
+        "sma50": 64.608,
+        "sma200": 83.8643,
+        "rsi14": 27.95,
+        "volume_ratio": 1.023
       },
       {
         "symbol": "SKHY",
         "name": "SK하이닉스 ADR",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
-        "points": 111,
+        "points": 112,
         "quality": "partial",
-        "score": 28,
-        "label": "주의",
+        "score": 44,
+        "label": "관망",
         "reasons": [
           {
             "text": "일부 지표 누락 · 중립 처리",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-14.6%)",
+            "text": "50일선 아래 (-6.0%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-5.3%)",
-            "tone": "neg"
+            "text": "20일선 위 (+3.2%)",
+            "tone": "pos"
           },
           {
             "text": "20일선이 50일선 아래",
             "tone": "neg"
           }
         ],
-        "close": 117.46,
-        "ret_1d": -0.05381,
-        "ret_20d": -0.038632,
-        "sma20": 124.0795,
-        "sma50": 137.615,
+        "close": 128.35,
+        "ret_1d": 0.092712,
+        "ret_20d": 0.046815,
+        "sma20": 124.3665,
+        "sma50": 136.5308,
         "sma200": null,
-        "rsi14": 43.04,
-        "volume_ratio": 0.925
+        "rsi14": 49.31,
+        "volume_ratio": 0.824
       },
       {
         "symbol": "NTRA",
         "name": "나테라",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 42,
+        "score": 59,
         "label": "관망",
         "reasons": [
           {
-            "text": "200일선 위 (+6.1%)",
+            "text": "200일선 위 (+16.0%)",
             "tone": "pos"
           },
           {
-            "text": "50일선 아래 (-14.5%)",
+            "text": "50일선 아래 (-5.8%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-0.6%)",
-            "tone": "neg"
+            "text": "20일 수익률 +13.4%",
+            "tone": "pos"
           },
           {
-            "text": "20일선이 50일선 아래",
-            "tone": "neg"
+            "text": "20일선 위 (+8.3%)",
+            "tone": "pos"
           }
         ],
-        "close": 297.44,
-        "ret_1d": 0.026895,
-        "ret_20d": 0.031059,
-        "sma20": 299.142,
-        "sma50": 347.7429,
-        "sma200": 280.4482,
-        "rsi14": 43.16,
-        "volume_ratio": 0.892
+        "close": 326.09,
+        "ret_1d": 0.096322,
+        "ret_20d": 0.134344,
+        "sma20": 301.073,
+        "sma50": 346.2517,
+        "sma200": 281.0434,
+        "rsi14": 54.41,
+        "volume_ratio": 1.285
       },
       {
         "symbol": "BMNR",
         "name": "비트마인 이머션 테크놀로지스",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -505,53 +505,53 @@
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-44.8%)",
+            "text": "200일선 아래 (-45.7%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-39.9%)",
+            "text": "50일선 아래 (-40.0%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -33.2%",
+            "text": "20일 수익률 -32.8%",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-17.3%)",
+            "text": "20일선 아래 (-17.2%)",
             "tone": "neg"
           }
         ],
-        "close": 10.86,
-        "ret_1d": -0.039788,
-        "ret_20d": -0.332103,
-        "sma20": 13.1285,
-        "sma50": 18.0716,
-        "sma200": 19.6873,
-        "rsi14": 29.06,
-        "volume_ratio": 0.733
+        "close": 10.66,
+        "ret_1d": -0.018416,
+        "ret_20d": -0.327869,
+        "sma20": 12.8685,
+        "sma50": 17.7608,
+        "sma200": 19.6427,
+        "rsi14": 28.39,
+        "volume_ratio": 1.168
       },
       {
         "symbol": "NEE",
         "name": "넥스트에라 에너지",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 28,
+        "score": 29,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-8.6%)",
+            "text": "200일선 아래 (-7.5%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-4.6%)",
+            "text": "50일선 아래 (-3.6%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-6.1%)",
+            "text": "20일선 아래 (-4.8%)",
             "tone": "neg"
           },
           {
@@ -559,21 +559,59 @@
             "tone": "pos"
           }
         ],
-        "close": 79.2,
-        "ret_1d": -0.013453,
-        "ret_20d": -0.071948,
-        "sma20": 84.3855,
-        "sma50": 82.9956,
-        "sma200": 86.6337,
-        "rsi14": 30.29,
-        "volume_ratio": 0.946
+        "close": 80.09,
+        "ret_1d": 0.011237,
+        "ret_20d": -0.051291,
+        "sma20": 84.169,
+        "sma50": 83.0398,
+        "sma200": 86.5712,
+        "rsi14": 35.23,
+        "volume_ratio": 1.028
       },
       {
         "symbol": "NU",
         "name": "누 홀딩스",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
+        "currency": "USD",
+        "points": 251,
+        "quality": "ok",
+        "score": 32,
+        "label": "주의",
+        "reasons": [
+          {
+            "text": "200일선 아래 (-9.9%)",
+            "tone": "neg"
+          },
+          {
+            "text": "50일선 아래 (-5.2%)",
+            "tone": "neg"
+          },
+          {
+            "text": "20일선 위 (+0.2%)",
+            "tone": "pos"
+          },
+          {
+            "text": "20일선이 50일선 아래",
+            "tone": "neg"
+          }
+        ],
+        "close": 12.32,
+        "ret_1d": -0.017544,
+        "ret_20d": -0.000811,
+        "sma20": 12.2995,
+        "sma50": 12.997,
+        "sma200": 13.6801,
+        "rsi14": 48.07,
+        "volume_ratio": 0.69
+      },
+      {
+        "symbol": "ALAB",
+        "name": "아스테라 랩스",
+        "status": "ok",
+        "error": null,
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -581,15 +619,15 @@
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-8.4%)",
+            "text": "200일선 아래 (-21.5%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-4.0%)",
+            "text": "50일선 아래 (-13.3%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 위 (+2.0%)",
+            "text": "20일선 위 (+3.8%)",
             "tone": "pos"
           },
           {
@@ -597,75 +635,37 @@
             "tone": "neg"
           }
         ],
-        "close": 12.54,
-        "ret_1d": 0.0,
-        "ret_20d": -0.011041,
-        "sma20": 12.3,
-        "sma50": 13.0638,
-        "sma200": 13.6924,
-        "rsi14": 50.4,
-        "volume_ratio": 0.917
-      },
-      {
-        "symbol": "ALAB",
-        "name": "아스테라 랩스",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-15",
-        "currency": "USD",
-        "points": 251,
-        "quality": "ok",
-        "score": 16,
-        "label": "주의",
-        "reasons": [
-          {
-            "text": "200일선 아래 (-28.8%)",
-            "tone": "neg"
-          },
-          {
-            "text": "50일선 아래 (-22.7%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선 아래 (-6.1%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선이 50일선 아래",
-            "tone": "neg"
-          }
-        ],
-        "close": 187.8,
-        "ret_1d": 0.01877,
-        "ret_20d": -0.071859,
-        "sma20": 200.0825,
-        "sma50": 242.8434,
-        "sma200": 263.7164,
-        "rsi14": 43.09,
-        "volume_ratio": 0.56
+        "close": 207.41,
+        "ret_1d": 0.10442,
+        "ret_20d": -0.019802,
+        "sma20": 199.873,
+        "sma50": 239.1956,
+        "sma200": 264.2045,
+        "rsi14": 49.44,
+        "volume_ratio": 0.916
       },
       {
         "symbol": "VRT",
         "name": "버티브 홀딩스",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 15,
+        "score": 18,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-37.0%)",
+            "text": "200일선 아래 (-32.1%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-17.0%)",
+            "text": "50일선 아래 (-10.0%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-8.1%)",
+            "text": "20일선 아래 (-0.7%)",
             "tone": "neg"
           },
           {
@@ -673,97 +673,21 @@
             "tone": "neg"
           }
         ],
-        "close": 168.22,
-        "ret_1d": -0.013835,
-        "ret_20d": -0.10839,
-        "sma20": 182.9485,
-        "sma50": 202.6818,
-        "sma200": 267.0683,
-        "rsi14": 40.39,
-        "volume_ratio": 0.771
+        "close": 181.13,
+        "ret_1d": 0.076745,
+        "ret_20d": -0.048537,
+        "sma20": 182.4865,
+        "sma50": 201.2416,
+        "sma200": 266.7518,
+        "rsi14": 46.89,
+        "volume_ratio": 1.127
       },
       {
         "symbol": "NVTS",
         "name": "나비타스 세미컨덕터",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
-        "currency": "USD",
-        "points": 251,
-        "quality": "ok",
-        "score": 12,
-        "label": "주의",
-        "reasons": [
-          {
-            "text": "200일선 아래 (-49.1%)",
-            "tone": "neg"
-          },
-          {
-            "text": "50일선 아래 (-21.3%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일 수익률 -15.2%",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선 아래 (-8.4%)",
-            "tone": "neg"
-          }
-        ],
-        "close": 6.68,
-        "ret_1d": 0.003003,
-        "ret_20d": -0.152284,
-        "sma20": 7.296,
-        "sma50": 8.4833,
-        "sma200": 13.1292,
-        "rsi14": 40.75,
-        "volume_ratio": 0.663
-      },
-      {
-        "symbol": "QBTS",
-        "name": "디웨이브 퀀텀",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-15",
-        "currency": "USD",
-        "points": 251,
-        "quality": "ok",
-        "score": 33,
-        "label": "주의",
-        "reasons": [
-          {
-            "text": "200일선 아래 (-49.4%)",
-            "tone": "neg"
-          },
-          {
-            "text": "50일선 아래 (-15.9%)",
-            "tone": "neg"
-          },
-          {
-            "text": "20일선 위 (+3.5%)",
-            "tone": "pos"
-          },
-          {
-            "text": "20일선이 50일선 아래",
-            "tone": "neg"
-          }
-        ],
-        "close": 8.77,
-        "ret_1d": 0.017401,
-        "ret_20d": 0.011534,
-        "sma20": 8.475,
-        "sma50": 10.4263,
-        "sma200": 17.339,
-        "rsi14": 45.39,
-        "volume_ratio": 0.695
-      },
-      {
-        "symbol": "SMR",
-        "name": "뉴스케일파워",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -771,75 +695,151 @@
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-69.5%)",
+            "text": "200일선 아래 (-47.3%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-43.3%)",
+            "text": "50일선 아래 (-17.4%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -36.3%",
+            "text": "20일선 아래 (-4.7%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-20.2%)",
+            "text": "20일선이 50일선 아래",
             "tone": "neg"
           }
         ],
-        "close": 2.72,
-        "ret_1d": -0.021583,
-        "ret_20d": -0.362998,
-        "sma20": 3.408,
-        "sma50": 4.8004,
-        "sma200": 8.9191,
-        "rsi14": 26.84,
-        "volume_ratio": 1.073
+        "close": 6.92,
+        "ret_1d": 0.035928,
+        "ret_20d": -0.089474,
+        "sma20": 7.262,
+        "sma50": 8.3823,
+        "sma200": 13.1193,
+        "rsi14": 43.14,
+        "volume_ratio": 0.92
+      },
+      {
+        "symbol": "QBTS",
+        "name": "디웨이브 퀀텀",
+        "status": "ok",
+        "error": null,
+        "src_date": "2026-12-16",
+        "currency": "USD",
+        "points": 251,
+        "quality": "ok",
+        "score": 36,
+        "label": "주의",
+        "reasons": [
+          {
+            "text": "200일선 아래 (-49.7%)",
+            "tone": "neg"
+          },
+          {
+            "text": "50일선 아래 (-15.5%)",
+            "tone": "neg"
+          },
+          {
+            "text": "20일선 위 (+2.2%)",
+            "tone": "pos"
+          },
+          {
+            "text": "20일선이 50일선 아래",
+            "tone": "neg"
+          }
+        ],
+        "close": 8.69,
+        "ret_1d": -0.009122,
+        "ret_20d": 0.075495,
+        "sma20": 8.5055,
+        "sma50": 10.2843,
+        "sma200": 17.2912,
+        "rsi14": 44.86,
+        "volume_ratio": 0.699
+      },
+      {
+        "symbol": "SMR",
+        "name": "뉴스케일파워",
+        "status": "ok",
+        "error": null,
+        "src_date": "2026-12-16",
+        "currency": "USD",
+        "points": 251,
+        "quality": "ok",
+        "score": 16,
+        "label": "주의",
+        "reasons": [
+          {
+            "text": "200일선 아래 (-70.1%)",
+            "tone": "neg"
+          },
+          {
+            "text": "50일선 아래 (-43.5%)",
+            "tone": "neg"
+          },
+          {
+            "text": "20일 수익률 -35.2%",
+            "tone": "neg"
+          },
+          {
+            "text": "20일선 아래 (-20.6%)",
+            "tone": "neg"
+          }
+        ],
+        "close": 2.65,
+        "ret_1d": -0.025735,
+        "ret_20d": -0.352078,
+        "sma20": 3.336,
+        "sma50": 4.693,
+        "sma200": 8.8697,
+        "rsi14": 26.06,
+        "volume_ratio": 0.537
       },
       {
         "symbol": "COHR",
         "name": "코히런트",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
-        "score": 56,
-        "label": "관망",
+        "score": 68,
+        "label": "우호",
         "reasons": [
           {
-            "text": "200일선 아래 (-15.2%)",
+            "text": "200일선 아래 (-12.6%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 위 (+6.3%)",
+            "text": "50일선 위 (+10.3%)",
             "tone": "pos"
           },
           {
-            "text": "20일 수익률 +23.5%",
+            "text": "20일 수익률 +22.8%",
             "tone": "pos"
           },
           {
-            "text": "20일선 위 (+8.0%)",
+            "text": "20일선 위 (+10.3%)",
             "tone": "pos"
           }
         ],
-        "close": 251.19,
-        "ret_1d": -0.003689,
-        "ret_20d": 0.234774,
-        "sma20": 232.4955,
-        "sma50": 236.3724,
-        "sma200": 296.3618,
-        "rsi14": 54.61,
-        "volume_ratio": 0.681
+        "close": 258.98,
+        "ret_1d": 0.031012,
+        "ret_20d": 0.228208,
+        "sma20": 234.9015,
+        "sma50": 234.7848,
+        "sma200": 296.2527,
+        "rsi14": 56.83,
+        "volume_ratio": 0.674
       },
       {
         "symbol": "CRDO",
         "name": "크레도 테크놀로지 그룹 홀딩",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "USD",
         "points": 251,
         "quality": "ok",
@@ -847,32 +847,32 @@
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-53.0%)",
+            "text": "200일선 아래 (-48.4%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-39.8%)",
+            "text": "50일선 아래 (-32.6%)",
             "tone": "neg"
           },
           {
-            "text": "20일 수익률 -30.2%",
+            "text": "20일 수익률 -25.3%",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-19.9%)",
+            "text": "20일선 아래 (-10.7%)",
             "tone": "neg"
           }
         ],
-        "close": 84.31,
-        "ret_1d": 0.007288,
-        "ret_20d": -0.301549,
-        "sma20": 105.2662,
-        "sma50": 140.0552,
-        "sma200": 179.444,
-        "rsi14": 33.46,
-        "volume_ratio": 0.602
+        "close": 92.63,
+        "ret_1d": 0.098683,
+        "ret_20d": -0.252683,
+        "sma20": 103.7002,
+        "sma50": 137.4912,
+        "sma200": 179.4207,
+        "rsi14": 39.43,
+        "volume_ratio": 0.951
       }
     ]
   },
-  "generatedAt": "2026-12-17T02:50:41+09:00"
+  "generatedAt": "2026-12-17T06:18:04+09:00"
 }
