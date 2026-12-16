@@ -193,23 +193,23 @@
         "name": "삼성전자",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "KRW",
-        "points": 244,
+        "points": 245,
         "quality": "ok",
         "score": 15,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-29.3%)",
+            "text": "200일선 아래 (-28.3%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-16.7%)",
+            "text": "50일선 아래 (-14.8%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-7.1%)",
+            "text": "20일선 아래 (-5.4%)",
             "tone": "neg"
           },
           {
@@ -217,37 +217,37 @@
             "tone": "neg"
           }
         ],
-        "close": 171700.0,
-        "ret_1d": -0.021652,
-        "ret_20d": -0.09774,
-        "sma20": 184890.0,
-        "sma50": 206198.0,
-        "sma200": 242834.25,
-        "rsi14": 37.72,
-        "volume_ratio": 1.203
+        "close": 174000.0,
+        "ret_1d": 0.013395,
+        "ret_20d": -0.106317,
+        "sma20": 183855.0,
+        "sma50": 204238.0,
+        "sma200": 242704.25,
+        "rsi14": 39.47,
+        "volume_ratio": 0.931
       },
       {
         "symbol": "000660.KS",
         "name": "SK하이닉스",
         "status": "ok",
         "error": null,
-        "src_date": "2026-12-15",
+        "src_date": "2026-12-16",
         "currency": "KRW",
-        "points": 244,
+        "points": 245,
         "quality": "ok",
-        "score": 23,
+        "score": 21,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-25.8%)",
+            "text": "200일선 아래 (-24.5%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-10.1%)",
+            "text": "50일선 아래 (-7.6%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-2.8%)",
+            "text": "20일선 아래 (-1.2%)",
             "tone": "neg"
           },
           {
@@ -255,14 +255,14 @@
             "tone": "neg"
           }
         ],
-        "close": 1155000.0,
-        "ret_1d": -0.030227,
-        "ret_20d": 0.051913,
-        "sma20": 1188300.0,
-        "sma50": 1285200.0,
-        "sma200": 1556055.0,
-        "rsi14": 44.47,
-        "volume_ratio": 0.903
+        "close": 1176000.0,
+        "ret_1d": 0.018182,
+        "ret_20d": 0.027972,
+        "sma20": 1189900.0,
+        "sma50": 1273260.0,
+        "sma200": 1556910.0,
+        "rsi14": 46.09,
+        "volume_ratio": 0.985
       },
       {
         "symbol": "AAPL",
@@ -300,7 +300,7 @@
         "sma50": 345.7044,
         "sma200": 309.9303,
         "rsi14": 32.41,
-        "volume_ratio": 1.288
+        "volume_ratio": 1.292
       },
       {
         "symbol": "FLNC",
@@ -338,7 +338,7 @@
         "sma50": 5.4603,
         "sma200": 12.7357,
         "rsi14": 62.16,
-        "volume_ratio": 1.537
+        "volume_ratio": 1.54
       },
       {
         "symbol": "CPER",
@@ -414,7 +414,7 @@
         "sma50": 64.608,
         "sma200": 83.8643,
         "rsi14": 27.95,
-        "volume_ratio": 1.023
+        "volume_ratio": 1.027
       },
       {
         "symbol": "SKHY",
@@ -452,7 +452,7 @@
         "sma50": 136.5308,
         "sma200": null,
         "rsi14": 49.31,
-        "volume_ratio": 0.824
+        "volume_ratio": 0.827
       },
       {
         "symbol": "NTRA",
@@ -490,7 +490,7 @@
         "sma50": 346.2517,
         "sma200": 281.0434,
         "rsi14": 54.41,
-        "volume_ratio": 1.285
+        "volume_ratio": 1.286
       },
       {
         "symbol": "BMNR",
@@ -528,7 +528,7 @@
         "sma50": 17.7608,
         "sma200": 19.6427,
         "rsi14": 28.39,
-        "volume_ratio": 1.168
+        "volume_ratio": 1.177
       },
       {
         "symbol": "NEE",
@@ -566,7 +566,7 @@
         "sma50": 83.0398,
         "sma200": 86.5712,
         "rsi14": 35.23,
-        "volume_ratio": 1.028
+        "volume_ratio": 1.03
       },
       {
         "symbol": "NU",
@@ -642,7 +642,7 @@
         "sma50": 239.1956,
         "sma200": 264.2045,
         "rsi14": 49.44,
-        "volume_ratio": 0.916
+        "volume_ratio": 0.918
       },
       {
         "symbol": "VRT",
@@ -680,7 +680,7 @@
         "sma50": 201.2416,
         "sma200": 266.7518,
         "rsi14": 46.89,
-        "volume_ratio": 1.127
+        "volume_ratio": 1.131
       },
       {
         "symbol": "NVTS",
@@ -718,7 +718,7 @@
         "sma50": 8.3823,
         "sma200": 13.1193,
         "rsi14": 43.14,
-        "volume_ratio": 0.92
+        "volume_ratio": 0.924
       },
       {
         "symbol": "QBTS",
@@ -756,7 +756,7 @@
         "sma50": 10.2843,
         "sma200": 17.2912,
         "rsi14": 44.86,
-        "volume_ratio": 0.699
+        "volume_ratio": 0.7
       },
       {
         "symbol": "SMR",
@@ -794,7 +794,7 @@
         "sma50": 4.693,
         "sma200": 8.8697,
         "rsi14": 26.06,
-        "volume_ratio": 0.537
+        "volume_ratio": 0.54
       },
       {
         "symbol": "COHR",
@@ -832,7 +832,7 @@
         "sma50": 234.7848,
         "sma200": 296.2527,
         "rsi14": 56.83,
-        "volume_ratio": 0.674
+        "volume_ratio": 0.675
       },
       {
         "symbol": "CRDO",
@@ -870,9 +870,9 @@
         "sma50": 137.4912,
         "sma200": 179.4207,
         "rsi14": 39.43,
-        "volume_ratio": 0.951
+        "volume_ratio": 0.963
       }
     ]
   },
-  "generatedAt": "2026-12-17T06:18:04+09:00"
+  "generatedAt": "2026-12-17T07:23:43+09:00"
 }
