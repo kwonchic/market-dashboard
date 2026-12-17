@@ -46,3 +46,14 @@ class TestQQQ(unittest.TestCase):
         p,t=fixture(date(2026,12,14),[(101,100)])
         self.assertEqual([e["stage"] for e in levels(p,t)["events"]],["touch","recovery"])
 
+
+    def test_weekly_chart_uses_prior_weeks_and_aggregates_ohlc(self):
+        p,t=fixture(date(2026,12,14),[(101,98),(105,100),(104,103)],count=146)
+        q=p["chart"]["result"][0]["indicators"]["quote"][0]
+        q["open"]=[100]*146+[100,101,105]
+        q["high"]=[101]*146+[103,106,106]
+        r=levels(p,t)
+        self.assertEqual(len(r["weekly_chart"]),26)
+        self.assertEqual(r["weekly_chart"][-1],["2026-12-16",100,106,98,104,100])
+        self.assertEqual(r["weekly_chart"][-2][-1],100)
+        self.assertEqual(r["price"],104)

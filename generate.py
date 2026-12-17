@@ -859,9 +859,13 @@ PAGE = '''<!DOCTYPE html>
   .qqq-quote{margin-top:12px;display:flex;align-items:baseline;gap:5px 11px;flex-wrap:wrap}
   .qqq-quote strong{font:700 clamp(25px,5vw,34px)/1.1 var(--disp);font-variant-numeric:tabular-nums}.qqq-quote small{font-size:12px;color:#b9cce2}
   .qqq-gap{font:600 14px var(--mono);color:#abdff5}
-  .qqq-track{position:relative;margin:18px 5px 12px;height:10px;border-radius:7px;background:linear-gradient(to right,#9c514b 0 var(--sma-x),#bd923f var(--sma-x) var(--near-x),#40647c var(--near-x) 100%)}
-  .qqq-tick{position:absolute;top:-4px;bottom:-4px;width:1px;background:#dce5f2}
-  .qqq-pin{position:absolute;left:var(--qqq-x);top:50%;transform:translate(-50%,-50%);width:15px;height:15px;border-radius:50%;background:#e7f7ff;border:2px solid #121d2b;box-shadow:0 0 0 1px #a9dff7}
+  .qqq-weekly{display:block;width:100%;max-height:330px;margin:12px auto 2px}
+  .qqq-weekly text{fill:#bac8d8;font:13px var(--mono)}
+  .qqq-legend{display:flex;flex-wrap:wrap;gap:4px 13px;color:#b8c8d9;font-size:11px;margin:0 0 9px}
+  .qqq-legend span::before{display:inline-block;content:"";margin-right:4px;width:9px;height:8px;background:#72c4ae}
+  .qqq-legend .qqq-key-line::before{height:2px;vertical-align:middle;background:#f2c36c}
+  .qqq-legend .qqq-key-band::before{background:#9a7338}
+  .qqq-legend .qqq-key-now::before{width:7px;height:7px;border-radius:50%;background:#eff9ff}
   .qqq-levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
   .qqq-level{min-width:0;padding:7px 9px;background:#0d1621;border:1px solid #2a394d;border-radius:8px;font-size:12px;color:#b9cce2}
   .qqq-level b{display:block;font:600 14px var(--mono);color:var(--hi);margin-top:1px}
@@ -879,6 +883,70 @@ PAGE = '''<!DOCTYPE html>
   </div>
   <div class="content">__US____KR____WL__</div>
 </div></body></html>'''
+
+def qqq_weekly_svg(q):
+    from datetime import date
+    from math import ceil, floor, isfinite
+    series = []
+    for row in (q.get("weekly_chart") or [])[-26:]:
+        try:
+            day = date.fromisoformat(row[0])
+            op, hi, lo, close, sma = map(float, row[1:])
+            if not all(isfinite(v) and v > 0 for v in (op, hi, lo, close, sma)):
+                continue
+            if not lo <= min(op, close) <= max(op, close) <= hi:
+                continue
+            series.append((day, op, hi, lo, close, sma))
+        except (ValueError, IndexError, TypeError, OverflowError):
+            continue
+    if len(series) < 2:
+        return '<p class="qqq-note">주봉 차트 데이터 대기 중</p>'
+    bottom = min(min(r[3], r[5]) for r in series)
+    top = max(max(r[2], r[5] * 1.03) for r in series)
+    span = max(top - bottom, 5)
+    step = next((v for v in (2, 5, 10, 20, 25, 50, 100, 200, 500, 1000) if v >= span / 5), 2000)
+    min_y, max_y = floor((bottom - span * .035) / step) * step, ceil((top + span * .035) / step) * step
+    left, right, upper, lower = 18, 423, 13, 175
+    pitch = (right-left) / len(series)
+    def x(i):
+        return left + (i + .5) * pitch
+    def y(v):
+        return lower - (v-min_y) / (max_y-min_y) * (lower-upper)
+    grids = []
+    for value in range(min_y, max_y+1, step):
+        yy = y(value)
+        grids.append(f'<path d="M{left} {yy:.1f}H{right}" stroke="#2c3b4e"/>'
+                     f'<text x="430" y="{yy+4:.1f}">${value:,}</text>')
+    lows = [(x(i),y(r[5])) for i,r in enumerate(series)]
+    highs = [(x(i),y(r[5]*1.03)) for i,r in enumerate(series)]
+    def points(seq):
+        return " ".join(f"{a:.1f},{b:.1f}" for a,b in seq)
+    candles = []
+    for i,(d,op,hi,lo,close,sma) in enumerate(series):
+        xx, yy = x(i), min(y(op),y(close))
+        color = "#72c4ae" if close >= op else "#ec8f88"
+        width = min(pitch*.58,12)
+        current = i == len(series)-1
+        fill = "#152232" if current else color
+        dash = ' stroke-dasharray="2 1"' if current else ""
+        close_mark = (f'<circle cx="{xx:.1f}" cy="{y(close):.1f}" r="3.1" fill="#eff9ff" stroke="#14202e"/>' if current else "")
+        candles.append(f'<g><title>{d} 시가 ${op:.2f} · 고가 ${hi:.2f} · 저가 ${lo:.2f} · 종가/최근가 ${close:.2f} · 120주선 ${sma:.2f}</title>'
+                       f'<line x1="{xx:.1f}" x2="{xx:.1f}" y1="{y(hi):.1f}" y2="{y(lo):.1f}" stroke="{color}"/>'
+                       f'<rect x="{xx-width/2:.1f}" y="{yy:.1f}" width="{width:.1f}" height="{max(1.5, abs(y(op)-y(close))):.1f}"'
+                       f' rx=".6" fill="{fill}" stroke="{color}"{dash}/>{close_mark}</g>')
+    dates = []
+    for i in sorted({0, len(series)//2, len(series)-1} if len(series)>4 else {0,len(series)-1}):
+        d = series[i][0]
+        anchor = "start" if i==0 else ("end" if i==len(series)-1 else "middle")
+        dates.append(f'<text x="{x(i):.1f}" y="195" text-anchor="{anchor}">{d.month}/{d.day:02d}</text>')
+    return (f'<svg class="qqq-weekly" viewBox="0 0 482 203" role="img" aria-label="QQQ 최근 주봉 캔들, 120주선, 3% 사전 알림 구간">'
+            f'{"".join(grids)}<polygon points="{points(highs+list(reversed(lows)))}" fill="#f5ba55" fill-opacity=".18"/>'
+            f'<polyline points="{points(highs)}" fill="none" stroke="#e4b45b" stroke-dasharray="4 4"/>'
+            f'<polyline points="{points(lows)}" fill="none" stroke="#f2c36c" stroke-width="2"/>'
+            f'{"".join(candles)}{"".join(dates)}</svg>'
+            '<div class="qqq-legend"><span>주봉 캔들</span><span class="qqq-key-line">120주선</span>'
+            '<span class="qqq-key-band">+3% 사전 알림 구간</span><span class="qqq-key-now">이번 주 · 흰 점은 최근가</span></div>')
+
 
 def qqq_card(data):
     q = data.get("qqq") or {}
@@ -914,17 +982,12 @@ def qqq_card(data):
         state, tone = "사전 알림 구간", "near"
     else:
         state, tone = "알림 구간 밖", ""
-    lower, upper = min(-3, gap - 1.5), max(6, gap + 1.5)
-    def x(pct):
-        return f"{100 * (pct - lower) / (upper - lower):.3f}%"
     quote_label = "이전 시세" if stale else ("정규장 종가" if q.get("session_closed") else "정규장 시세")
     return f"""<section class="qqq-card" aria-label="QQQ 120주 이동평균">
       <div class="qqq-head">{title}<span class="qqq-state {tone}">{state}</span></div>
       <div class="qqq-quote"><small>{quote_label}</small><strong>${price:,.2f}</strong>
         <span class="qqq-gap">{gap:+.2f}%</span><small>120주선 대비</small></div>
-      <div class="qqq-track" aria-hidden="true" style="--sma-x:{x(0)};--near-x:{x(3)};--qqq-x:{x(gap)}">
-        <i class="qqq-tick" style="left:var(--sma-x)"></i><i class="qqq-tick" style="left:var(--near-x)"></i><i class="qqq-pin"></i>
-      </div>
+      {qqq_weekly_svg(q)}
       <div class="qqq-levels">
         <div class="qqq-level">120주선 · 터치 기준<b>${sma:,.2f}</b></div>
         <div class="qqq-level">120주선 +3% · 사전 알림 상단<b>${sma * 1.03:,.2f}</b></div>
