@@ -851,6 +851,22 @@ PAGE = '''<!DOCTYPE html>
   .wf-body ol,.wf-body ul{margin:0 0 0 18px}.wf-body li{margin-bottom:4px}
   .disclaimer{margin-top:14px;font-size:11.5px;color:var(--dim);line-height:1.55}
   .srcs{margin-top:10px;font-family:var(--mono);font-size:10.5px;color:#3F4C5E;line-height:1.7}
+
+  .qqq-card{margin:16px 0 14px;border:1px solid #304054;border-radius:15px;background:linear-gradient(125deg,#162333,var(--panel) 62%);padding:16px 18px}
+  .qqq-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .qqq-title{font-size:17px;font-weight:700;line-height:1.3}.qqq-state{font-size:12px;font-weight:700;padding:3px 9px;border:1px solid currentColor;border-radius:99px;color:#b9cce2}
+  .qqq-state.near{color:#ffd07a}.qqq-state.below{color:#ffaaa1}.qqq-state.recovered{color:#80d7a8}
+  .qqq-quote{margin-top:12px;display:flex;align-items:baseline;gap:5px 11px;flex-wrap:wrap}
+  .qqq-quote strong{font:700 clamp(25px,5vw,34px)/1.1 var(--disp);font-variant-numeric:tabular-nums}.qqq-quote small{font-size:12px;color:#b9cce2}
+  .qqq-gap{font:600 14px var(--mono);color:#abdff5}
+  .qqq-track{position:relative;margin:18px 5px 12px;height:10px;border-radius:7px;background:linear-gradient(to right,#9c514b 0 var(--sma-x),#bd923f var(--sma-x) var(--near-x),#40647c var(--near-x) 100%)}
+  .qqq-tick{position:absolute;top:-4px;bottom:-4px;width:1px;background:#dce5f2}
+  .qqq-pin{position:absolute;left:var(--qqq-x);top:50%;transform:translate(-50%,-50%);width:15px;height:15px;border-radius:50%;background:#e7f7ff;border:2px solid #121d2b;box-shadow:0 0 0 1px #a9dff7}
+  .qqq-levels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+  .qqq-level{min-width:0;padding:7px 9px;background:#0d1621;border:1px solid #2a394d;border-radius:8px;font-size:12px;color:#b9cce2}
+  .qqq-level b{display:block;font:600 14px var(--mono);color:var(--hi);margin-top:1px}
+  .qqq-note{font-size:11px;color:#a6b5c8;margin-top:9px;line-height:1.45}
+  @media(max-width:480px){.qqq-card{padding:13px 12px}.qqq-title{font-size:16px}}
 </style>
 </head><body><div class="wrap">
   <input type="radio" name="tab" id="t-us" class="tabs-radio" checked>
@@ -866,25 +882,55 @@ PAGE = '''<!DOCTYPE html>
 
 def qqq_card(data):
     q = data.get("qqq") or {}
+    title = '<h2 class="qqq-title">QQQ · 120주 이동평균</h2>'
     try:
-        price, sma, gap = (float(q[k]) for k in ("price", "sma120", "gap_pct"))
+        price, sma = (float(q[k]) for k in ("price", "sma120"))
         from math import isfinite
         from datetime import date, datetime
-        if not all(map(isfinite, (price, sma, gap))) or min(price, sma) <= 0:
+        if not all(map(isfinite, (price, sma))) or min(price, sma) <= 0:
             raise ValueError()
         day = date.fromisoformat(q["date"])
         through = date.fromisoformat(q["weekly_through"])
         stamp = datetime.fromisoformat(q["quote_at"])
-        stale = q.get("status") != "ok" or (datetime.now(stamp.tzinfo) - stamp).total_seconds() > 5 * 86400
-        line = f'QQQ ${price:,.2f} · 120주선 ${sma:,.2f} · 이격도 {gap:+.2f}%'
-        note = f'{day} 미국 정규장 시세 · {through}까지 완료된 120개 주봉 · Yahoo Finance · 지연 가능'
-        if stale:
-            note = "이전 시세 (갱신 지연) · " + note
+        age = (datetime.now(stamp.tzinfo) - stamp).total_seconds()
+        stale = q.get("status") != "ok" or age > 5 * 86400 or age < -120
+        gap = (price - sma) / sma * 100
+        if not isfinite(gap):
+            raise ValueError()
     except (KeyError, ValueError, TypeError, OverflowError):
-        line, note = "데이터 대기", "120개 완료 주봉과 QQQ 정규장 시세가 필요합니다."
-    return (f'<section class="pm-card" aria-label="QQQ 120주 이동평균">'
-            f'<div class="pm-head"><strong>QQQ · 120주 이동평균</strong></div>'
-            f'<div>{line}</div><div class="tmeta">{note}</div></section>')
+        return (f'<section class="qqq-card" aria-label="QQQ 120주 이동평균">{title}'
+                '<p class="qqq-note">시세 확인 대기 중</p></section>')
+
+    if stale:
+        state, tone = "시세 갱신 지연", ""
+    elif gap <= 0:
+        state, tone = "120주선 터치·하회", "below"
+    elif q.get("below_cycle"):
+        state, tone = "종가 복귀 확인 대기", "near"
+    elif any(isinstance(e, dict) and e.get("stage") == "recovery" and e.get("date") == day.isoformat()
+             for e in (q.get("events") or [])):
+        state, tone = "120주선 위 종가 복귀", "recovered"
+    elif gap <= 3 + 1e-10:
+        state, tone = "사전 알림 구간", "near"
+    else:
+        state, tone = "알림 구간 밖", ""
+    lower, upper = min(-3, gap - 1.5), max(6, gap + 1.5)
+    def x(pct):
+        return f"{100 * (pct - lower) / (upper - lower):.3f}%"
+    quote_label = "이전 시세" if stale else ("정규장 종가" if q.get("session_closed") else "정규장 시세")
+    return f"""<section class="qqq-card" aria-label="QQQ 120주 이동평균">
+      <div class="qqq-head">{title}<span class="qqq-state {tone}">{state}</span></div>
+      <div class="qqq-quote"><small>{quote_label}</small><strong>${price:,.2f}</strong>
+        <span class="qqq-gap">{gap:+.2f}%</span><small>120주선 대비</small></div>
+      <div class="qqq-track" aria-hidden="true" style="--sma-x:{x(0)};--near-x:{x(3)};--qqq-x:{x(gap)}">
+        <i class="qqq-tick" style="left:var(--sma-x)"></i><i class="qqq-tick" style="left:var(--near-x)"></i><i class="qqq-pin"></i>
+      </div>
+      <div class="qqq-levels">
+        <div class="qqq-level">120주선 · 터치 기준<b>${sma:,.2f}</b></div>
+        <div class="qqq-level">120주선 +3% · 사전 알림 상단<b>${sma * 1.03:,.2f}</b></div>
+      </div>
+      <p class="qqq-note">{day} 미국 현지 기준 · 완료 주봉 {through}까지 · Yahoo Finance</p>
+    </section>"""
 
 
 def build_page(data):
