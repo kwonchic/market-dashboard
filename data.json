@@ -874,5 +874,20 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T12:26:13+09:00"
+  "generatedAt": "2026-12-17T12:26:13+09:00",
+  "qqq": {
+    "status": "ok",
+    "currency": "USD",
+    "price": 638.94,
+    "sma120": 591.7021,
+    "gap_pct": 7.9834,
+    "day_low": 627.83,
+    "quote_at": "2026-12-16T21:00:00+00:00",
+    "date": "2026-12-16",
+    "weekly_through": "2026-12-11",
+    "session_closed": true,
+    "below_cycle": false,
+    "events": [],
+    "source": "Yahoo Finance chart"
+  }
 }

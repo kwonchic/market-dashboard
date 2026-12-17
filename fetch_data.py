@@ -13,6 +13,7 @@ import json, os, re, subprocess, sys, time
 from datetime import datetime, timezone, timedelta
 
 import watchlist as wl
+import qqq_sma
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 KST = timezone(timedelta(hours=9))
@@ -203,9 +204,21 @@ def upd_watchlist(d, fetcher=None, now_ts=None):
     now_ts = int(time.time()) if now_ts is None else now_ts
     d["watchlist"] = wl.refresh_watchlist(fetcher, d.get("watchlist"), now_ts, log)
 
+def upd_qqq(d):
+    try:
+        body = fetch(qqq_sma.URL, timeout=15, browser_ua=True, https_only=True, follow_redirects=False)
+        fresh = qqq_sma.levels(json.loads(body), datetime.now(timezone.utc))
+        if fresh["quote_at"] < (d.get("qqq") or {}).get("quote_at", ""):
+            raise ValueError("older QQQ quote")
+        d["qqq"] = fresh
+    except Exception:
+        d["qqq"] = {**(d.get("qqq") or {}), "status": "stale"}
+        raise
+
+
 STEPS = [("hy", upd_hy), ("vix", upd_vix), ("trend_us", upd_trend_us),
          ("real_yield", upd_real_yield), ("fx", upd_fx), ("cape", upd_cape),
-         ("watchlist", upd_watchlist)]
+         ("watchlist", upd_watchlist), ("qqq", upd_qqq)]
 
 def main():
     path = os.path.join(HERE, "data.json")

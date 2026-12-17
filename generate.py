@@ -452,6 +452,7 @@ def pane_html(mkt,data):
     <div class="caveat"><i>◈</i><span>{st["caveat"]}</span></div>
     {pm_guardian_html(mkt,inds,pos,exit_hits,data,st)}
   </div>
+{qqq_card(data) if mkt=="us" else ""}
   {tiles_html(mkt,inds,exit_hits)}
   <div class="section-h"><span class="eyebrow">핵심 지표 · 눌러서 설명</span><span class="rule"></span></div>
   <div class="detail">{core}</div>
@@ -862,6 +863,29 @@ PAGE = '''<!DOCTYPE html>
   </div>
   <div class="content">__US____KR____WL__</div>
 </div></body></html>'''
+
+def qqq_card(data):
+    q = data.get("qqq") or {}
+    try:
+        price, sma, gap = (float(q[k]) for k in ("price", "sma120", "gap_pct"))
+        from math import isfinite
+        from datetime import date, datetime
+        if not all(map(isfinite, (price, sma, gap))) or min(price, sma) <= 0:
+            raise ValueError()
+        day = date.fromisoformat(q["date"])
+        through = date.fromisoformat(q["weekly_through"])
+        stamp = datetime.fromisoformat(q["quote_at"])
+        stale = q.get("status") != "ok" or (datetime.now(stamp.tzinfo) - stamp).total_seconds() > 5 * 86400
+        line = f'QQQ ${price:,.2f} · 120주선 ${sma:,.2f} · 이격도 {gap:+.2f}%'
+        note = f'{day} 미국 정규장 시세 · {through}까지 완료된 120개 주봉 · Yahoo Finance · 지연 가능'
+        if stale:
+            note = "이전 시세 (갱신 지연) · " + note
+    except (KeyError, ValueError, TypeError, OverflowError):
+        line, note = "데이터 대기", "120개 완료 주봉과 QQQ 정규장 시세가 필요합니다."
+    return (f'<section class="pm-card" aria-label="QQQ 120주 이동평균">'
+            f'<div class="pm-head"><strong>QQQ · 120주 이동평균</strong></div>'
+            f'<div>{line}</div><div class="tmeta">{note}</div></section>')
+
 
 def build_page(data):
     panes = {"US": pane_html("us", data), "KR": pane_html("kr", data), "WL": watchlist_pane_html(data)}
