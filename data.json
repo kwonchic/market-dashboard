@@ -756,7 +756,7 @@
         "sma50": 9.7686,
         "sma200": 17.0148,
         "rsi14": 48.14,
-        "volume_ratio": 0.354
+        "volume_ratio": 0.353
       },
       {
         "symbol": "SMR",
@@ -874,7 +874,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-25T04:03:15+09:00",
+  "generatedAt": "2026-12-25T05:17:21+09:00",
   "qqq": {
     "status": "ok",
     "currency": "USD",
