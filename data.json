@@ -121,12 +121,11 @@
       "last_attempt_at": "2026-12-25T21:35:06+09:00"
     },
     "fx": {
-      "num": 1334,
-      "val": "~1,334원 · 안정",
+      "num": 1335,
+      "val": "~1,335원 · 안정",
       "src_date": "12-25",
       "auto": true,
-      "tone": "green",
-      "note": "validFrom 2026-12-25T21:34:19.000+09:00"
+      "tone": "green"
     },
     "bok": {
       "num": 3.25,
@@ -875,7 +874,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-25T21:35:08+09:00",
+  "generatedAt": "2026-12-25T23:35:17+09:00",
   "qqq": {
     "status": "ok",
     "currency": "USD",
