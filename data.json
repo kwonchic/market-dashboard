@@ -3,21 +3,21 @@
   "note_freshness": "페이지 생성 시각과 지표별 기준일은 다르다. 국내 수급은 '수급 기준일'(완료 거래일, 연도 포함)을 따로 표시하며, 수집 실패 시 이전 값을 지연/실패로 표시한다. 출처: 국내 가격·수급 토스증권 Open API, 삼성전자 PBR Valueline, 기준금리 한국은행.",
   "us": {
     "trend": {
-      "num": 1,
-      "val": "상승 · 200일선 위",
+      "num": 0,
+      "val": "200일선 이탈",
       "src_date": "12-29",
       "auto": false,
-      "tone": "green",
-      "note": "S&P 7,407 / 50일선 7,399 / 200일선 7,395 · 63일 고점대비 -5.3% · 20일 1.5%",
+      "tone": "red",
+      "note": "S&P 7,392 / 50일선 7,394 / 200일선 7,399 · 63일 고점대비 -5.5% · 20일 0.6%",
       "above20": true,
-      "above50": true,
-      "above200": true,
+      "above50": false,
+      "above200": false,
       "ma200_up": true,
-      "golden": true,
-      "dd63": -0.0527,
-      "reb63": 0.0744,
-      "dd252": -0.0527,
-      "r20": 0.015
+      "golden": false,
+      "dd63": -0.0546,
+      "reb63": 0.0724,
+      "dd252": -0.0546,
+      "r20": 0.0065
     },
     "cape": {
       "num": 38.21,
@@ -26,9 +26,9 @@
       "auto": true
     },
     "hy": {
-      "num": 353,
-      "val": "353bp · 주의 구간",
-      "src_date": "12-24",
+      "num": 352,
+      "val": "352bp · 주의 구간",
+      "src_date": "12-28",
       "auto": true
     },
     "breadth": {
@@ -38,7 +38,7 @@
       "auto": true
     },
     "vix": {
-      "num": 15.5,
+      "num": 15.6,
       "val": "16 · 잠잠",
       "src_date": "12-29",
       "auto": true,
@@ -301,7 +301,7 @@
         "sma50": 345.7238,
         "sma200": 312.7521,
         "rsi14": 50.98,
-        "volume_ratio": 0.532
+        "volume_ratio": 0.533
       },
       {
         "symbol": "FLNC",
@@ -339,7 +339,7 @@
         "sma50": 5.3708,
         "sma200": 12.3963,
         "rsi14": 58.74,
-        "volume_ratio": 0.651
+        "volume_ratio": 0.653
       },
       {
         "symbol": "CPER",
@@ -415,7 +415,7 @@
         "sma50": 59.4754,
         "sma200": 81.6362,
         "rsi14": 41.97,
-        "volume_ratio": 0.68
+        "volume_ratio": 0.688
       },
       {
         "symbol": "SKHY",
@@ -453,7 +453,7 @@
         "sma50": 131.9,
         "sma200": null,
         "rsi14": 45.06,
-        "volume_ratio": 0.911
+        "volume_ratio": 0.933
       },
       {
         "symbol": "NTRA",
@@ -529,7 +529,7 @@
         "sma50": 16.2652,
         "sma200": 19.3802,
         "rsi14": 47.18,
-        "volume_ratio": 0.648
+        "volume_ratio": 0.652
       },
       {
         "symbol": "NEE",
@@ -719,7 +719,7 @@
         "sma50": 7.9798,
         "sma200": 13.0575,
         "rsi14": 44.37,
-        "volume_ratio": 0.715
+        "volume_ratio": 0.721
       },
       {
         "symbol": "QBTS",
@@ -757,7 +757,7 @@
         "sma50": 9.6867,
         "sma200": 16.9692,
         "rsi14": 45.06,
-        "volume_ratio": 0.645
+        "volume_ratio": 0.659
       },
       {
         "symbol": "SMR",
@@ -795,7 +795,7 @@
         "sma50": 4.155,
         "sma200": 8.5484,
         "rsi14": 41.79,
-        "volume_ratio": 0.861
+        "volume_ratio": 0.863
       },
       {
         "symbol": "COHR",
@@ -871,19 +871,19 @@
         "sma50": 123.1487,
         "sma200": 178.947,
         "rsi14": 41.97,
-        "volume_ratio": 0.548
+        "volume_ratio": 0.551
       }
     ]
   },
-  "generatedAt": "2026-12-30T00:39:52+09:00",
+  "generatedAt": "2026-12-30T05:16:16+09:00",
   "qqq": {
     "status": "ok",
     "currency": "USD",
-    "price": 679.07,
+    "price": 674.3,
     "sma120": 595.3169,
-    "gap_pct": 14.0687,
-    "day_low": 676.38,
-    "quote_at": "2026-12-29T15:39:51+00:00",
+    "gap_pct": 13.2674,
+    "day_low": 673.295,
+    "quote_at": "2026-12-29T20:16:15+00:00",
     "date": "2026-12-29",
     "weekly_through": "2026-12-24",
     "session_closed": false,
@@ -1096,7 +1096,7 @@
         676.19,
         679.38,
         672.19,
-        679.07,
+        674.3,
         595.3169
       ]
     ]
