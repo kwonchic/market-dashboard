@@ -122,8 +122,8 @@
       "last_error": "token_failed: {'status': 403, 'body': '{\"error\":\"access_denied\",\"error_description\":\"IP address not allowed\"}'}"
     },
     "fx": {
-      "num": 1339,
-      "val": "~1,339원 · 안정",
+      "num": 1331,
+      "val": "~1,331원 · 안정",
       "src_date": "12-30",
       "auto": true,
       "tone": "green"
@@ -196,7 +196,7 @@
         "error": null,
         "src_date": "2026-12-29",
         "currency": "KRW",
-        "points": 245,
+        "points": 244,
         "quality": "ok",
         "score": 17,
         "label": "주의",
@@ -234,7 +234,7 @@
         "error": null,
         "src_date": "2026-12-29",
         "currency": "KRW",
-        "points": 245,
+        "points": 244,
         "quality": "ok",
         "score": 17,
         "label": "주의",
@@ -301,7 +301,7 @@
         "sma50": 345.7226,
         "sma200": 313.2185,
         "rsi14": 50.58,
-        "volume_ratio": 0.476
+        "volume_ratio": 0.479
       },
       {
         "symbol": "FLNC",
@@ -339,7 +339,7 @@
         "sma50": 5.379,
         "sma200": 12.3454,
         "rsi14": 56.78,
-        "volume_ratio": 0.706
+        "volume_ratio": 0.71
       },
       {
         "symbol": "CPER",
@@ -415,7 +415,7 @@
         "sma50": 58.7316,
         "sma200": 81.2845,
         "rsi14": 39.67,
-        "volume_ratio": 0.613
+        "volume_ratio": 0.618
       },
       {
         "symbol": "SKHY",
@@ -453,7 +453,7 @@
         "sma50": 131.5166,
         "sma200": null,
         "rsi14": 42.69,
-        "volume_ratio": 1.038
+        "volume_ratio": 1.048
       },
       {
         "symbol": "NTRA",
@@ -491,7 +491,7 @@
         "sma50": 333.2134,
         "sma200": 285.765,
         "rsi14": 47.13,
-        "volume_ratio": 0.746
+        "volume_ratio": 0.773
       },
       {
         "symbol": "BMNR",
@@ -529,7 +529,7 @@
         "sma50": 16.087,
         "sma200": 19.3413,
         "rsi14": 43.91,
-        "volume_ratio": 0.761
+        "volume_ratio": 0.77
       },
       {
         "symbol": "NEE",
@@ -567,7 +567,7 @@
         "sma50": 83.8186,
         "sma200": 86.2219,
         "rsi14": 54.11,
-        "volume_ratio": 0.593
+        "volume_ratio": 0.599
       },
       {
         "symbol": "NU",
@@ -643,7 +643,7 @@
         "sma50": 221.7514,
         "sma200": 268.1056,
         "rsi14": 45.28,
-        "volume_ratio": 0.649
+        "volume_ratio": 0.652
       },
       {
         "symbol": "VRT",
@@ -681,7 +681,7 @@
         "sma50": 194.2182,
         "sma200": 263.9155,
         "rsi14": 47.6,
-        "volume_ratio": 0.5
+        "volume_ratio": 0.519
       },
       {
         "symbol": "NVTS",
@@ -719,7 +719,7 @@
         "sma50": 7.9504,
         "sma200": 13.0414,
         "rsi14": 43.11,
-        "volume_ratio": 1.384
+        "volume_ratio": 1.46
       },
       {
         "symbol": "QBTS",
@@ -757,7 +757,7 @@
         "sma50": 9.6309,
         "sma200": 16.9264,
         "rsi14": 47.2,
-        "volume_ratio": 1.089
+        "volume_ratio": 1.102
       },
       {
         "symbol": "SMR",
@@ -795,7 +795,7 @@
         "sma50": 4.0984,
         "sma200": 8.5044,
         "rsi14": 40.85,
-        "volume_ratio": 1.006
+        "volume_ratio": 1.009
       },
       {
         "symbol": "COHR",
@@ -833,7 +833,7 @@
         "sma50": 231.962,
         "sma200": 296.8545,
         "rsi14": 49.37,
-        "volume_ratio": 0.414
+        "volume_ratio": 0.448
       },
       {
         "symbol": "CRDO",
@@ -871,11 +871,11 @@
         "sma50": 121.5453,
         "sma200": 178.8062,
         "rsi14": 39.96,
-        "volume_ratio": 0.643
+        "volume_ratio": 0.649
       }
     ]
   },
-  "generatedAt": "2026-12-30T08:35:08+09:00",
+  "generatedAt": "2026-12-30T12:39:04+09:00",
   "qqq": {
     "status": "ok",
     "currency": "USD",
