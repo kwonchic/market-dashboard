@@ -589,6 +589,24 @@ class RefreshStockTests(unittest.TestCase):
         self.assertEqual((s["status"], s["error"], s["src_date"]), ("ok", None, "2026-11-13"))
         self.assertNotEqual(s["close"], 1.0)
 
+    def test_older_success_preserves_entire_newer_row_and_marks_stale(self):
+        prior = dict(self.prior, src_date="2026-11-14", close=123.45)
+        logs = []
+        result = wl.refresh_stock("AAPL", "Apple", make_fetcher(ALL_OK), prior, NOW_TS, log=logs.append)
+        self.assertEqual(result, dict(prior, status="stale", error="older_quote"))
+        self.assertEqual(logs, ["[watchlist] AAPL: older_quote"])
+        self.assertEqual(wl.freshness(result, "2026-11-14")[0], "stale")
+
+    def test_same_date_correction_replaces_prior(self):
+        prior = dict(self.prior, status="stale", error="older_quote", close=123.45)
+        result = wl.refresh_stock("AAPL", "Apple", make_fetcher(ALL_OK), prior, NOW_TS)
+        self.assertEqual(result, self.prior)
+
+    def test_invalid_newer_prior_does_not_block_valid_quote(self):
+        prior = dict(self.prior, src_date="2026-11-14", close=float("nan"))
+        result = wl.refresh_stock("AAPL", "Apple", make_fetcher(ALL_OK), prior, NOW_TS)
+        self.assertEqual(result, self.prior)
+
     def test_requests_only_the_validated_chart_url(self):
         seen = []
         wl.refresh_stock("AAPL", "Apple", make_fetcher(ALL_OK, seen), None, NOW_TS)
@@ -689,6 +707,17 @@ class RefreshWatchlistTests(unittest.TestCase):
             self.assertEqual(items[sym]["status"], "stale")
             self.assertEqual(items[sym]["src_date"], prev["src_date"])
             self.assertEqual(items[sym]["score"], prev["score"])
+
+    def test_older_symbol_does_not_block_other_symbols(self):
+        first = wl.refresh_watchlist(make_fetcher(ALL_OK), None, NOW_TS)
+        prev = {i["symbol"]: i for i in first["items"]}
+        prev["005930.KS"]["src_date"] = "2026-11-14"
+        prev["AAPL"]["src_date"] = "2026-11-12"
+        second = wl.refresh_watchlist(make_fetcher(ALL_OK), first, NOW_TS)
+        items = {i["symbol"]: i for i in second["items"]}
+        self.assertEqual(items["005930.KS"], dict(prev["005930.KS"], status="stale", error="older_quote"))
+        self.assertEqual((items["AAPL"]["status"], items["AAPL"]["src_date"]), ("ok", "2026-11-13"))
+        self.assertEqual(items["000660.KS"], prev["000660.KS"])
 
     def test_unexpected_exception_type_in_one_symbol_is_contained(self):
         outcomes = dict(ALL_OK)

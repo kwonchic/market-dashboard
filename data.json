@@ -192,25 +192,25 @@
       {
         "symbol": "005930.KS",
         "name": "삼성전자",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-29",
+        "status": "stale",
+        "error": "older_quote",
+        "src_date": "2026-12-30",
         "currency": "KRW",
-        "points": 244,
+        "points": 245,
         "quality": "ok",
-        "score": 17,
+        "score": 16,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-25.2%)",
+            "text": "200일선 아래 (-27.3%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-7.3%)",
+            "text": "50일선 아래 (-9.5%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-1.1%)",
+            "text": "20일선 아래 (-3.4%)",
             "tone": "neg"
           },
           {
@@ -218,37 +218,37 @@
             "tone": "neg"
           }
         ],
-        "close": 181100.0,
-        "ret_1d": 0.01343,
-        "ret_20d": -0.055295,
-        "sma20": 183165.0,
-        "sma50": 195386.0,
-        "sma200": 242140.75,
-        "rsi14": 46.31,
-        "volume_ratio": 0.811
+        "close": 176100.0,
+        "ret_1d": -0.027609,
+        "ret_20d": -0.088509,
+        "sma20": 182310.0,
+        "sma50": 194678.0,
+        "sma200": 242081.75,
+        "rsi14": 43.0,
+        "volume_ratio": 0.771
       },
       {
         "symbol": "000660.KS",
         "name": "SK하이닉스",
-        "status": "ok",
-        "error": null,
-        "src_date": "2026-12-29",
+        "status": "stale",
+        "error": "older_quote",
+        "src_date": "2026-12-30",
         "currency": "KRW",
-        "points": 244,
+        "points": 245,
         "quality": "ok",
-        "score": 17,
+        "score": 15,
         "label": "주의",
         "reasons": [
           {
-            "text": "200일선 아래 (-26.1%)",
+            "text": "200일선 아래 (-28.3%)",
             "tone": "neg"
           },
           {
-            "text": "50일선 아래 (-5.9%)",
+            "text": "50일선 아래 (-8.5%)",
             "tone": "neg"
           },
           {
-            "text": "20일선 아래 (-5.0%)",
+            "text": "20일선 아래 (-7.2%)",
             "tone": "neg"
           },
           {
@@ -256,14 +256,14 @@
             "tone": "neg"
           }
         ],
-        "close": 1157000.0,
-        "ret_1d": 0.020282,
-        "ret_20d": -0.064673,
-        "sma20": 1217650.0,
-        "sma50": 1230100.0,
-        "sma200": 1566195.0,
-        "rsi14": 44.99,
-        "volume_ratio": 0.649
+        "close": 1124000.0,
+        "ret_1d": -0.028522,
+        "ret_20d": -0.107937,
+        "sma20": 1210850.0,
+        "sma50": 1228120.0,
+        "sma200": 1567125.0,
+        "rsi14": 42.29,
+        "volume_ratio": 0.588
       },
       {
         "symbol": "AAPL",

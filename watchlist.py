@@ -300,6 +300,7 @@ FORMULA_VERSION = 1
 SAFE_ERRORS = {
     "fetch_failed": "데이터 조회 실패",
     "invalid_payload": "데이터 형식 오류",
+    "older_quote": "이전보다 오래된 시세 응답",
     "no_data": "데이터 없음",
 }
 NUM_FIELDS = ("close", "ret_1d", "ret_20d", "sma20", "sma50", "sma200", "rsi14", "volume_ratio")
@@ -383,7 +384,7 @@ def _sanitize_prior(prior, symbol, name):
 
 def refresh_stock(symbol, name, fetcher, prior, now_ts=None, log=None):
     """한 종목을 독립적으로 갱신. 어떤 예외도 밖으로 내보내지 않는다.
-    실패 시: 신뢰할 수 있는 이전 객체는 stale로 표시해 그대로 보존(src_date 유지), 없으면 unavailable."""
+    실패 또는 날짜 역행 시: 신뢰할 수 있는 이전 객체는 stale로 표시해 그대로 보존(src_date 유지), 없으면 unavailable."""
     now_ts = int(time.time()) if now_ts is None else now_ts
     code = None
     try:
@@ -392,7 +393,12 @@ def refresh_stock(symbol, name, fetcher, prior, now_ts=None, log=None):
         code = "fetch_failed"
     else:
         try:
-            return build_stock(symbol, name, json.loads(body), now_ts)
+            updated = build_stock(symbol, name, json.loads(body), now_ts)
+            previous = _sanitize_prior(prior, symbol, name)
+            if previous is not None and updated["src_date"] < previous["src_date"]:
+                code = "older_quote"
+            else:
+                return updated
         except Exception:
             code = "invalid_payload"
     if log:
